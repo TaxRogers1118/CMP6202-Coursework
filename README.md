@@ -16,7 +16,7 @@ DATASET\
 The dataset was aquired from Kaggle and is public domain
 (https://www.google.com/url?q=https%3A%2F%2Fwww.kaggle.com%2Fdatasets%2Fdevanshibavaria%2Fwater-potability-dataset-with-10-parameteres)
 
-RUNNING THE NOTEBOOK\
+RUNNING THE NOTEBOOK
 1. Download the notebook the dataset from this repository
 2. Upload the notebook to google colab and download the dataset to your google drive
 3. Change the datapath to fit where the dataset is stored in your drive
